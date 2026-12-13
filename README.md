@@ -95,7 +95,7 @@ flowchart TD
 ### Installation
 
 ```bash
-pip install agent-telemetry-ebpf
+pip install "git+https://github.com/devsoniclk/agent-telemetry-ebpf.git"
 ```
 
 Or install from source in development mode:
